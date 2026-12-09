@@ -41,7 +41,7 @@ With this first clear early Genesis deliverable, we will have a foundation to te
 
 <img width="1044" height="554" alt="Three phases, two go/no-go gates by year" src="https://github.com/user-attachments/assets/0d2ac28b-6574-45fe-a7bf-7bae5f8a6485" />
 
-Fund roadmap · 3 phases, 2 gates
+Fund roadmap · 3 phases, 3 gates
 
 **Year-5 deliverables:**
 - Genesis tissue reference released, with a hidden test set for AI models (ovarian biology benchmark) in use by outside groups
