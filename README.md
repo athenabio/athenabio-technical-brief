@@ -15,10 +15,10 @@ We are seeking an anchor donor and a coalition of co-funders. Capital milestone 
 
 **The bottleneck**
 Ovarian biology has no validated biomarkers, no standardized clinical endpoints and no reference dataset. Private markets will not build these, because no single sponsor can capture their value.
-**- No surrogate endpoints.** There is no accepted measure of oocyte quality for ovarian aging. That makes trials slow, costly and hard to justify.
-**- Low-quality data and data scarcity.** While we improve capturing large population menopause and transition data, which is going to take a long time, it is still hard to have access to whatever currently exists, which is of very poor quality. 
-**- No screening infrastructure.** OVARIA, a program we funded, found candidate ovarian-aging targets in UK Biobank data. It must now build its own in vitro screening system, because none exists.
-**- Incentive alignment.** Academic institutions and labs are not incentivized to build for open science due to current funding and granting structures. 
+- **No surrogate endpoints.** There is no accepted measure of oocyte quality for ovarian aging. That makes trials slow, costly and hard to justify.
+- **Low-quality data and data scarcity.** While we improve capturing large population menopause and transition data, which is going to take a long time, it is still hard to have access to whatever currently exists, which is of very poor quality. 
+- **No screening infrastructure.** OVARIA, a program we funded, found candidate ovarian-aging targets in UK Biobank data. It must now build its own in vitro screening system, because none exists.
+- **Incentive alignment.** Academic institutions and labs are not incentivized to build for open science due to current funding and granting structures. 
 Validated biomarkers and shared reference data behave like public goods, given it will be an open science tool. They are expensive to make, useful to everyone, and impossible to monetize alone. Philanthropy is the funder that fits.
 
 **Goal and milestones**
