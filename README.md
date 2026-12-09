@@ -14,6 +14,7 @@ We are seeking an anchor donor and a coalition of co-funders. Capital milestone 
 **Why us:** the AthenaDAO alumni team successfully implemented a novel funding mechanism and deployed more than $1.5M into women's health R&D. From 450 projects diligenced over 4 cohorts, it negotiated 4 IP deals, 1 academic spin-out, and has a global academic and industry network focused on the field of ovarian aging and health. Researchers funded have been published, received NIH awards, as well as brokered pharma deals post-funding by the team. 
 
 **The bottleneck**
+
 Ovarian biology has no validated biomarkers, no standardized clinical endpoints and no reference dataset. Private markets will not build these, because no single sponsor can capture their value.
 - **No surrogate endpoints.** There is no accepted measure of oocyte quality for ovarian aging. That makes trials slow, costly and hard to justify.
 - **Low-quality data and data scarcity.** While we improve capturing large population menopause and transition data, which is going to take a long time, it is still hard to have access to whatever currently exists, which is of very poor quality. 
