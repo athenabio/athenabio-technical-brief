@@ -24,7 +24,7 @@ Validated biomarkers and shared reference data behave like public goods, given i
 **Goal and milestones**
 
 **Genesis - A foundation  multimodal ovarian dataset**
-The first project would build a uniformly processed, community-shareable multimodal atlas of the aging human ovary by drawing on an existing biobank of cryopreserved tissue from 161 donor ovaries spanning ages 12-19 (*n*=11), 20-29 (*n*=33), 30-39(*n*=37), 40-49(*n*=49), and > 50 (*n*=31).
+The first project would build a uniformly processed, community-shareable multimodal atlas of the aging human ovary by drawing on an existing biobank of cryopreserved tissue from 161 donor ovaries spanning ages 12-19 (*n*=11), 20-29 (*n*=33), 30-39 (*n*=37), 40-49 (*n*=49), and > 50 (*n*=31).
 
 _Tissue from organ donors without known gynecological pathology is extremely valuable._
 
@@ -121,5 +121,5 @@ We will publish these numbers every year against targets set in advance, includi
 - Network: continues on government and industry funding, using fund data as the base for new grants.
 - AthenaBIO: sets up the structure for open-access and winds down the operations, sets up an endowment for the upkeep and management of the infrastructure, or continues the work only if a new thesis justifies it.
 
-**For more information and date room access :**
+**For more information and data room access :**
 - hello@athenabio
