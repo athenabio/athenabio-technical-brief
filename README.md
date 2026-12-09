@@ -24,13 +24,13 @@ Validated biomarkers and shared reference data behave like public goods, given i
 **Goal and milestones**
 
 **Genesis - A foundation  multimodal ovarian dataset**
-The first project would build a uniformly processed, community-shareable multimodal atlas of the aging human ovary by drawing on an existing biobank of cryopreserved tissue from 161 donor ovaries spanning ages 12-19
+The first project would build a uniformly processed, community-shareable multimodal atlas of the aging human ovary by drawing on an existing biobank of cryopreserved tissue from 161 donor ovaries spanning ages 12-19 (*n*=11), 20-29 (*n*=33), 30-39(*n*=37), 40-49(*n*=49), and > 50 (*n*=31).
 
 _Tissue from organ donors without known gynecological pathology is extremely valuable._
 
 Tissue samples (post-mortem donors) from both cortical and medullary compartments would be run through a single standardized pipeline to minimize batch effects: cryosections would be assigned to adjacent-section assays, including high-resolution single-cell spatial transcriptomics to preserve follicle-, stromal-, and vascular-niche architecture, along with H&E and multiplexed immunostained histology to anchor molecular states to tissue morphology. 
 
-Cells/nNuclei isolated from matched tissue would undergo joint or paired single-cell (scRNA-seq), single-nucleus (snRNA-seq) and chromatin (sn/scATAC-seq) sequencing methodsmodels to link gene expression with chromatin accessibility and gene regulatory programs, and a mass spectrometry-based proteomic arm (bulk or spatially resolved by laser microdissection of cortex versus medulla) would capture the protein-level and extracellular matrix changes, such as fibrosis and inflammaging, that transcripts alone often miss.
+Cells/nuclei isolated from matched tissue would undergo joint or paired single-cell (scRNA-seq), single-nucleus (snRNA-seq) and chromatin (sn/scATAC-seq) sequencing methods to link gene expression with chromatin accessibility and gene regulatory programs, and a mass spectrometry-based proteomic arm (bulk or spatially resolved by laser microdissection of cortex versus medulla) would capture the protein-level and extracellular matrix changes, such as fibrosis and inflammaging, that transcriptomics alone often miss.
 
 Study design would balance age, batch, and compartment across runs, including shared reference controls and bridging samples with rigorous QC, so that modalities can be registered into a common coordinate framework at the donor, sample, and cell level. Because the cohort is dense across the 20s through the 40s, when follicle depletion and the transition toward menopause accelerate, the dataset would capture continuous aging trajectories rather than a few age extremes, with the smaller adolescent and >50 groups serving as important anchors. 
 
