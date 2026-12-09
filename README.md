@@ -24,7 +24,7 @@ Validated biomarkers and shared reference data behave like public goods, given i
 
 **Goal and milestones**
 
-**Genesis - A foundation  multimodal ovarian dataset**
+**Genesis - A foundational  multimodal ovarian dataset**
 The first project would build a uniformly processed, community-shareable multimodal atlas of the aging human ovary by drawing on an existing biobank of cryopreserved tissue from 161 donor ovaries spanning ages 12-19 (*n*=11), 20-29 (*n*=33), 30-39 (*n*=37), 40-49 (*n*=49), and > 50 (*n*=31).
 
 _Tissue from organ donors without known gynecological pathology is extremely valuable._
@@ -41,7 +41,7 @@ With this first clear early Genesis deliverable, we will have a foundation to te
 
 <img width="1044" height="554" alt="Three phases, three go/no-go gates by year" src="https://github.com/user-attachments/assets/0d2ac28b-6574-45fe-a7bf-7bae5f8a6485" />
 
-Fund roadmap · 3 phases, 2 gates
+Fund roadmap · 3 phases, 3 gates
 
 **Year-5 deliverables:**
 - Genesis tissue reference released, with a hidden test set for AI models (ovarian biology benchmark) in use by outside groups
