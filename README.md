@@ -123,4 +123,4 @@ We will publish these numbers every year against targets set in advance, includi
 - AthenaBIO: sets up the structure for open-access and winds down the operations, sets up an endowment for the upkeep and management of the infrastructure, or continues the work only if a new thesis justifies it.
 
 **For more information and data room access :**
-- hello@athenabio
+- hello@athenabio.org
